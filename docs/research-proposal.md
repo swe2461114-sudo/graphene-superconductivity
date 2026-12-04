@@ -1,6 +1,6 @@
 # Research proposal
 
-Author: <your name>, <student ID>
+Author: Ariunbayar, swe2461114
 Repository: https://github.com/swe2461114-sudo/AI
 
 ## Problem
@@ -27,9 +27,9 @@ reported result can be traced to approved inputs and real QE output.
 ## Study structure
 Reference: QE-SSP example (references/QE-SSP/gr), ibrav = 4, nat = 2, ecutwfc = 40 Ry,
 SCF k-mesh 12x12x1, DOS NSCF k-mesh 48x48x1.
-- Cell / lattice parameters: <fill from scf.in>
-- Atom positions: <fill from scf.in>
-- Vacuum (c): <fill from scf.in>
+- Cell / lattice parameters: ibrav = 4 (hexagonal), a = 2.4639055825 Angstrom, c = 15.0 Angstrom
+- Atom positions (crystal coordinates): C 0.333333333 0.666666666 0.500000000; C 0.666666666 0.333333333 0.500000000 (nat = 2, ntyp = 1)
+- Vacuum (c): c = 15.0 Angstrom cell height; the layer sits at z = 0.5 in crystal coordinates
 - Pseudopotential: C.pbe-n-rrkjus_psl.0.1.UPF
 - PP SHA-256: 327c92c4a18b42c99135fef8b91e413e5aef4b4cf8c22aaadb869857f926d151
   (recorded in docs/pseudopotential-sha256.txt)
