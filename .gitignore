@@ -12,7 +12,6 @@ runs/**/tmp/
 references/
 
 # Large computational data
-runs/
 
 # Python caches
 __pycache__/
@@ -38,7 +37,6 @@ USER.md
 references/
 
 # Large computational data
-runs/
 
 # Python caches
 __pycache__/
