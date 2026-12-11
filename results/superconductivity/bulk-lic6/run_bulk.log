@@ -1,0 +1,15 @@
+12:05:48 START scf
+12:06:11 DONE scf
+     the Fermi energy is     8.5119 ev
+     convergence has been achieved in   8 iterations
+12:06:11 START bands
+12:06:37 DONE bands
+12:06:37 START bands_pp
+12:07:14 DONE bands_pp
+12:07:14 START nscf
+12:08:39 DONE nscf
+     the Fermi energy is     8.5153 ev
+12:08:39 START dos
+12:08:42 DONE dos
+#  E (eV)   dos(E)     Int dos(E) EFermi =    8.515 eV
+ -37.840  0.1900E-03  0.1900E-05
