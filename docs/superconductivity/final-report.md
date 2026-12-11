@@ -51,12 +51,14 @@ no claim that hypotheses preceded the calculations.
 - Interlayer state (monolayer, Gamma, E-E_F = -0.582 eV): projwfc gives Li 2s 0.740, Li 2p(m=1)
   0.231 (sum 0.988). "Li-s dominated, interlayer-like" is an interpretation; atomic projection
   does not prove spatial location. The bulk counterpart (+1.288 eV, unoccupied at Gamma) was
-  identified from energy/degeneracy only, with no bulk projection.
+  identified from energy/degeneracy and checked visually in lic6-band-dos.png (the band starts
+  at about +1.3 eV at Gamma and does not cross E_F); no bulk projection was done.
 
 ## 7. Density of States
 [QE] N(E_F): bulk 1.113, monolayer 1.985 states/eV per cell (ratio 1.78). dos.x EFermi matches
 NSCF E_F (8.515 and -1.062 eV). Computed with degauss = 0.02 Ry (about 0.27 eV);
-smearing convergence NOT checked. N(E_F) alone does not determine Tc.
+smearing convergence NOT checked. In the monolayer figure the DOS has a peak just above E_F (about +0.2 eV, read from the plot),
+so N(E_F) is sensitive to smearing and to the exact E_F. N(E_F) alone does not determine Tc.
 
 ## 8. Phonon Analysis
 [QE] Gamma-point phonons, monolayer only (ph.x, tr2_ph = 1e-14): 21 modes, all real,
