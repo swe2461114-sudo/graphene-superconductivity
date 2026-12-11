@@ -1,0 +1,76 @@
+{
+  "project": "Graphene Research Capstone",
+  "research_question": "Reproduce the electronic structure of bulk and monolayer LiC6",
+  "source": {
+    "doi": "10.1038/nphys2181",
+    "input_preparation_script": "scripts/prepare_lic6.py",
+    "status": "proposed_pending_human_approval"
+  },
+  "execution_policy": {
+    "qe_executed": false,
+    "approval_required_before_execution": true,
+    "raw_outputs_modified": false
+  },
+  "pseudopotentials": {
+    "directory": "runs/superconductivity/pseudo",
+    "carbon": {
+      "file": "C.pz-hgh.UPF",
+      "type": "norm-conserving",
+      "functional": "SLA-PZ-NOGX-NOGC",
+      "sha256": "1923c3182a6d3dd18a02a5fa79f8311402c79673e46e38ba37dcdfb1f739d7ae"
+    },
+    "lithium": {
+      "file": "Li.pz-s-hgh.UPF",
+      "type": "norm-conserving",
+      "functional": "SLA-PZ-NOGX-NOGC",
+      "sha256": "e0d76b108f649a18aac81d5799e4ca3537c81af22f83ddea1c16dcef862031ec",
+      "note": "semicore Li pseudopotential; deviation documented in docs/superconductivity/deviations.md"
+    }
+  },
+  "common_parameters": {
+    "nat": 7,
+    "composition": "LiC6",
+    "ecutwfc_Ry": 65,
+    "ecutrho_Ry": 260,
+    "input_dft": "pz",
+    "occupations": "smearing",
+    "smearing": "mv",
+    "degauss_Ry": 0.02,
+    "nbnd": 24,
+    "conv_thr": "1.0d-10",
+    "band_path": "Gamma-M-K-Gamma",
+    "band_path_points_per_segment": 40
+  },
+  "calculations": {
+    "bulk-lic6": {
+      "directory": "runs/superconductivity/bulk-lic6",
+      "lattice_representation": "ibrav=4; a=4.29 Angstrom; c=3.66 Angstrom; celldm(1)=8.10692507; celldm(3)=0.85314685",
+      "carbon_fractional_z": 0.5,
+      "lithium_fractional_position": [0.0, 0.0, 0.0],
+      "scf_grid": "12x12x12",
+      "nscf_grid": "18x18x18",
+      "inputs": ["scf.in", "nscf.in", "bands.in", "bands_pp.in", "dos.in"]
+    },
+    "mono-lic6": {
+      "directory": "runs/superconductivity/mono-lic6",
+      "lattice_representation": "ibrav=4; a=4.26 Angstrom; c=20.0 Angstrom; celldm(1)=8.05023329; celldm(3)=4.69483568",
+      "carbon_fractional_z": 0.5,
+      "lithium_fractional_position": [0.0, 0.0, 0.5915],
+      "scf_grid": "14x14x1",
+      "nscf_grid": "36x36x1",
+      "inputs": ["scf.in", "nscf.in", "bands.in", "bands_pp.in", "dos.in"]
+    }
+  },
+  "input_sha256": {
+    "bulk-lic6/bands.in": "b003897b6c604477f921e6bf55f4f3691871b0ddce7968bfcc8e63581e242501",
+    "bulk-lic6/bands_pp.in": "ec309c7bdfda5c95e9b435488b9a94002c67ca9d15c470d10979ef8c5a885c36",
+    "bulk-lic6/dos.in": "73db009849992bb6143e085276bf6c3b0dd06ecfe9d2c154d183e0d7aef4f76d",
+    "bulk-lic6/nscf.in": "e5dfcfbbe88ee64c262b65be2b0845a8e0940d361a10a7de402d23b6e92760fc",
+    "bulk-lic6/scf.in": "974b75cf571a8bf61a879a03e3ba142c4575adad791e4c7fefa529cc31f597bb",
+    "mono-lic6/bands.in": "c92d949e58127e10bc2be813f527e697a38223fc4a6089fcfb37dbfa3080472f",
+    "mono-lic6/bands_pp.in": "ec309c7bdfda5c95e9b435488b9a94002c67ca9d15c470d10979ef8c5a885c36",
+    "mono-lic6/dos.in": "73db009849992bb6143e085276bf6c3b0dd06ecfe9d2c154d183e0d7aef4f76d",
+    "mono-lic6/nscf.in": "f21b46348e8a6e2276ac000e7dcaff484cdb2fada0736edf1ec747ef100f106c",
+    "mono-lic6/scf.in": "2890f0a56983f2ebb2ac6ab1501a98babcf3b7afb13bce2976498553851af7ef"
+  }
+}
