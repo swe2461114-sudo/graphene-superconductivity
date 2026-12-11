@@ -1,0 +1,5 @@
+material,lambda,omega_log_cm-1,Tc_paper_K,Tc_python_K,abs_diff_K
+Bulk CaC6,0.68,284.3,11.5,11.575,0.075
+Mono CaC6,0.4,309.9,1.4,1.272,0.128
+Bulk LiC6,0.33,715.7,0.9,0.625,0.275
+Mono LiC6,0.61,277.8,8.1,8.165,0.065
