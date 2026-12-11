@@ -56,10 +56,12 @@ materials, so these are not predictions for real materials.
 ## 6. Human-AI validation record
 - Commit b86c8a2 ("written before the simulation") contained only an empty question
   template. Commits 4d35a9c and 17d3217 were named as answers but contained templates.
-- Post-simulation Step 7-4 analysis answers were completed and refined in
-  docs/superconductivity/analysis.md (commit 9b8a7e3) on 2026-12-11 after viewing the
-  Tc sweep results, with AI assistance used to verify asymptotic math limits and refine
-  phrasing. No claim is made that hypotheses preceded the simulation.
+- Step 7-4 answers are in docs/superconductivity/analysis.md, written by the student on
+  2026-12-11 AFTER viewing the Tc sweep results. The AI reviewed
+  them and pointed out errors: where the Tc increments peak (lambda ~0.8, not 1.0), the
+  lambda -> infinity limit of the exponent, a wrong numeric cap (75-100 K, corrected to
+  ~109 K), and wording that implied prior expectation. The student revised the text.
+  No claim is made that hypotheses preceded the simulation.
 - AI-generated scripts were checked by running them; outputs were compared with the
   handout table (calculate_tc.py) and with file contents (SCF/NSCF/DOS consistency:
   dos.x EFermi matches NSCF E_F).
@@ -69,3 +71,8 @@ materials, so these are not predictions for real materials.
 ## 7. Deviations and open items
 See deviations.md. Not done: smearing/cutoff/vacuum convergence, structural
 relaxation, q-mesh phonons, electron-phonon coupling.
+- Li semicore pseudopotential (Li.pz-s-hgh.UPF) instead of the handout's Li.pz-hgh.UPF.
+- Unverified educational settings: nbnd, smearing, degauss, conv_thr, NSCF grids.
+- Not done: lambda and omega_log calculation (Tc uses the paper's values),
+  full-BZ phonon stability (Gamma only).
+- Acoustic modes at Gamma are 71-82 cm-1 (not ~0); cause not determined.
