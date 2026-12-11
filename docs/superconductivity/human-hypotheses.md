@@ -1,8 +1,6 @@
-λ: 0.3 дээр 0.086 K, 0.7 дээр 12.234 K. Харин 0.9 → 1.0 → 1.1 → 1.2 → 1.3 → 1.4 → 1.5 дээр алхам бүрийн өсөлт 4.1, 3.8, 3.5, 3.3, 3.0 K болж багасаж байна. Шугаман өсөж байна уу, аль хэсэгт хурдан өсөж, аль хэсэгт удааширч байна вэ?
-ω_log: 100 дээр 2.939 K, 200 дээр 6.879 биш 5.879 K. Хоёр дахин ихэсвэл Tc хэд дахин ихэссэн бэ? Томьёонд ω_log хэрхэн орсныг хар.
-μ*: 0.08 дээр 11.680 K, 0.15 дээр 5.240 K. Чиглэл ямар байна вэ?
-4-р асуулт: Фонон зөөлрөхөд (давтамж буурахад) λ яадаг вэ? Тэгвэл ω_log ба λ бие даан өөрчлөгдөх үү?
-5-р асуулт: Γ дээр хуурмаг давтамж гараагүй. Энэ нь бүтэн тогтвортой байдлыг батлах уу, үгүй юу?# Post-simulation interpretation (NOT a pre-registered hypothesis)
+# Post-simulation interpretation (NOT a pre-registered hypothesis)
 
 Written on 2026-12-11 AFTER viewing the Tc sweep output.
 Commit b86c8a2 contained only the empty question template.
+
+## lambda, omega_log, mu*: what I think and why
