@@ -30,7 +30,7 @@ def grid(text):
     return " ".join(parts)
 
 
-def build(name, a, c, h, args, scf_grid):
+def build(name, a, c, h, args, scf_grid, nscf_grid):
     folder = BASE / name
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "tmp").mkdir(exist_ok=True)
@@ -78,7 +78,7 @@ ATOMIC_POSITIONS crystal
             f"0.0 0.0 0.0 1\n")                 # Gamma
     (folder / "scf.in").write_text(make("scf", auto(scf_grid)))
     (folder / "bands.in").write_text(make("bands", path))
-    (folder / "nscf.in").write_text(make("nscf", auto(args.nscf_grid)))
+    (folder / "nscf.in").write_text(make("nscf", auto(nscf_grid)))
     (folder / "bands_pp.in").write_text(
         "&BANDS\n  prefix  = 'lic6'\n  outdir  = './tmp'\n"
         "  filband = 'lic6.bands.dat'\n/\n")
@@ -99,11 +99,12 @@ def main():
                    help="default = QE norm-conserving default 4*ecutwfc")
     p.add_argument("--nscf-grid", type=grid, required=True)
     p.add_argument("--bulk-scf-grid", type=grid, required=True)
+    p.add_argument("--bulk-nscf-grid", type=grid, required=True)
     p.add_argument("--path-n", type=int, required=True,
                    help="k-points per segment of Gamma-M-K-Gamma")
     args = p.parse_args()
-    build("mono-lic6", 4.26, 20.0, 1.83, args, "14 14 1")
-    build("bulk-lic6", 4.29, 3.66, 1.83, args, args.bulk_scf_grid)
+    build("mono-lic6", 4.26, 20.0, 1.83, args, "14 14 1", args.nscf_grid)
+    build("bulk-lic6", 4.29, 3.66, 1.83, args, args.bulk_scf_grid, args.bulk_nscf_grid)
     print("NO CALCULATIONS EXECUTED. Review and approve inputs before running QE.")
 
 

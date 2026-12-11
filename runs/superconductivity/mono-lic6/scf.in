@@ -1,0 +1,37 @@
+&CONTROL
+  calculation = 'scf'
+  prefix      = 'lic6'
+  outdir      = './tmp'
+  pseudo_dir  = '../pseudo'
+  verbosity   = 'high'
+/
+&SYSTEM
+  ibrav       = 4
+  celldm(1)   = 8.05023329
+  celldm(3)   = 4.69483568
+  nat         = 7
+  ntyp        = 2
+  ecutwfc     = 65
+  ecutrho     = 260
+  input_dft   = 'pz'
+  occupations = 'smearing'
+  smearing    = 'mv'
+  degauss     = 0.02
+  nbnd        = 24
+/
+&ELECTRONS
+  conv_thr    = 1.0d-10
+/
+ATOMIC_SPECIES
+C  12.011 C.pz-hgh.UPF
+Li  6.94  Li.pz-s-hgh.UPF
+ATOMIC_POSITIONS crystal
+C  0.3333333333 0.0000000000 0.5000000000
+C  0.3333333333 0.3333333333 0.5000000000
+C  0.0000000000 0.3333333333 0.5000000000
+C  0.6666666667 0.0000000000 0.5000000000
+C  0.6666666667 0.6666666667 0.5000000000
+C  0.0000000000 0.6666666667 0.5000000000
+Li 0.0000000000 0.0000000000 0.5915000000
+K_POINTS automatic
+14 14 1 0 0 0

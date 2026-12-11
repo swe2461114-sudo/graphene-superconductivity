@@ -1,0 +1,6 @@
+&DOS
+  prefix  = 'lic6'
+  outdir  = './tmp'
+  degauss = 0.02
+  fildos  = 'lic6.dos'
+/
