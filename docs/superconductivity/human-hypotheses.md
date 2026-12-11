@@ -2,5 +2,5 @@
 
 Written on 2026-12-11 AFTER viewing the Tc sweep output.
 Commit b86c8a2 contained only the empty question template.
-
-STATUS: student answers NOT yet written.
+No hypotheses were recorded before the simulation. The student's
+post-simulation answers are in analysis.md.
