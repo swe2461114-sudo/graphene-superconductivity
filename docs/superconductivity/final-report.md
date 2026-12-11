@@ -111,7 +111,10 @@ Unit tests: 9 passed. One-parameter sensitivity study: results/superconductivity
 - AI-generated scripts were checked by running them. dos.x was launched twice before NSCF finished
   (the AI had put the commands in one block); the invalid DOS was detected because EFermi equalled the
   SCF value, deleted, and rerun after NSCF completed.
-- The inputs were checked by an OpenClaw agent; no QE job was run before approval.
+- The inputs were checked by an OpenClaw agent, which prepared calculation-manifest.json
+  (status proposed_pending_human_approval, qe_executed false). No QE job was run by the agent;
+  the student started the QE runs manually afterwards, which counts as the approval
+  (the manifest itself was not updated to 'approved').
 - Li2C6 (Li on both sides, reported 17-18 K in the handout) is already studied in the literature and
   is not claimed as a new prediction.
 
