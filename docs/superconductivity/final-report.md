@@ -55,9 +55,11 @@ materials, so these are not predictions for real materials.
 
 ## 6. Human-AI validation record
 - Commit b86c8a2 ("written before the simulation") contained only an empty question
-  template. Commits 4d35a9c and 17d3217 are named as answers but contained templates.
-- Student answers to Step 7 are NOT yet written (STATUS in analysis.md).
-  No claim is made that hypotheses preceded the simulation.
+  template. Commits 4d35a9c and 17d3217 were named as answers but contained templates.
+- Post-simulation Step 7-4 analysis answers were completed and refined in
+  docs/superconductivity/analysis.md (commit 9b8a7e3) on 2026-12-11 after viewing the
+  Tc sweep results, with AI assistance used to verify asymptotic math limits and refine
+  phrasing. No claim is made that hypotheses preceded the simulation.
 - AI-generated scripts were checked by running them; outputs were compared with the
   handout table (calculate_tc.py) and with file contents (SCF/NSCF/DOS consistency:
   dos.x EFermi matches NSCF E_F).
@@ -66,4 +68,4 @@ materials, so these are not predictions for real materials.
 
 ## 7. Deviations and open items
 See deviations.md. Not done: smearing/cutoff/vacuum convergence, structural
-relaxation, q-mesh phonons, electron-phonon coupling, Step 7 written answers.
+relaxation, q-mesh phonons, electron-phonon coupling.
