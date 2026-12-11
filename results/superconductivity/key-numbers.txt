@@ -1,0 +1,6 @@
+bulk-lic6 Gamma E-EF (eV): -1.377 -1.377 -0.995 -0.995 1.288
+bulk-lic6 M E-EF (eV): 0.439 2.444
+bulk-lic6 N(E_F) = 1.113 states/eV per cell (EFermi=8.515)
+mono-lic6 Gamma E-EF (eV): -1.706 -1.706 -1.340 -1.340 -0.582 2.415 2.961
+mono-lic6 M E-EF (eV): 0.118 1.710 1.990
+mono-lic6 N(E_F) = 1.985 states/eV per cell (EFermi=-1.062)
