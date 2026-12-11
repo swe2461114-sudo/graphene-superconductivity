@@ -21,3 +21,9 @@
   (~0.27 eV); smearing convergence NOT checked.
 - Orbital character of the non-degenerate Gamma state not yet confirmed (projwfc/pp.x).
 - Structures were not relaxed with these pseudopotentials (a, h from paper Table 1).
+
+# Gamma-point phonon (monolayer LiC6, ph.x, tr2_ph = 1e-14)
+- 21 frequencies, all real (min 71.0 cm-1, max 1429.8 cm-1).
+- Lowest three (71.0, 81.6, 81.6 cm-1) are not ~0: structure not relaxed with
+  these pseudopotentials, ASR not applied. Gamma-only does NOT prove stability.
+- lambda and omega_log were NOT calculated (would need q-mesh + elph).
