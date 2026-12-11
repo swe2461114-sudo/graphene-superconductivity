@@ -1,0 +1,2 @@
+1923c3182a6d3dd18a02a5fa79f8311402c79673e46e38ba37dcdfb1f739d7ae  runs/superconductivity/pseudo/C.pz-hgh.UPF
+e0d76b108f649a18aac81d5799e4ca3537c81af22f83ddea1c16dcef862031ec  runs/superconductivity/pseudo/Li.pz-s-hgh.UPF
