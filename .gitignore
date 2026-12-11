@@ -3,40 +3,12 @@ runs/**/tmp/
 *.save/
 *.wfc*
 *.mix*
+_ph0/
+
 # Large raw outputs may be archived separately; preserve references and hashes
-.DS_Store
-.env
-*.key
 
 # Downloaded reference repositories
 references/
-
-# Large computational data
-
-# Python caches
-__pycache__/
-.pytest_cache/
-*.pyc
-
-# Credentials and local environment
-.env
-.env.*
-!.env.example
-*.key
-
-# macOS
-.DS_Store
-
-# OpenClaw agent workspace state (local, may contain personal info)
-.openclaw/
-IDENTITY.md
-SOUL.md
-USER.md
-
-# Downloaded reference repositories
-references/
-
-# Large computational data
 
 # Python caches
 __pycache__/
